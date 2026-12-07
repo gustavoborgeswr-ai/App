@@ -1,0 +1,3132 @@
+[
+  {
+    "id": "plano-1",
+    "perfil_id": "7d1c2a40-0000-4000-8000-000000000001",
+    "conteudo": {
+      "id": "aluno-hipertenso-joelho",
+      "perfil": {
+        "nome": "Aluno exemplo (hipertensão e joelho)",
+        "objetivo": "hipertrofia",
+        "nivel": "intermediario",
+        "dias_semana": 4
+      },
+      "status": "aprovado",
+      "modelo": {
+        "nome": "upper_lower_4",
+        "descricao": "Superior e inferior, 4 dias por semana (duas de cada)"
+      },
+      "periodizacao": {
+        "tipo": "linear",
+        "descricao": "Intensidade sobe e volume cai ao longo das semanas; a última semana é de descarga.",
+        "fonte": "Rhea et al. (2002); Kraemer e Ratamess (2004)",
+        "duracao_semanas": 4
+      },
+      "aerobio": {
+        "modalidade": {
+          "id": "bicicleta_ergometrica",
+          "nome": "Bicicleta ergométrica"
+        },
+        "fc_maxima": {
+          "valor": 172,
+          "metodo": "Tanaka (208 - 0,7 x idade)"
+        },
+        "metodo_zonas": "Karvonen (reserva de FC)",
+        "zonas": [
+          {
+            "zona": "Z1",
+            "nome": "Recuperação",
+            "fc_min": 121,
+            "fc_max": 131
+          },
+          {
+            "zona": "Z2",
+            "nome": "Base aeróbia",
+            "fc_min": 131,
+            "fc_max": 141
+          },
+          {
+            "zona": "Z3",
+            "nome": "Limiar aeróbio",
+            "fc_min": 141,
+            "fc_max": 152
+          },
+          {
+            "zona": "Z4",
+            "nome": "Limiar anaeróbio",
+            "fc_min": 152,
+            "fc_max": 162
+          },
+          {
+            "zona": "Z5",
+            "nome": "Esforço máximo",
+            "fc_min": 162,
+            "fc_max": 172
+          }
+        ],
+        "zona_alvo": "Z2",
+        "faixa_fc": [
+          131,
+          141
+        ],
+        "sessoes_semana": 2,
+        "minutos_por_sessao": 30,
+        "volume_semanal_min": 60
+      },
+      "semanas": [
+        {
+          "semana": 1,
+          "fase": "acumulacao",
+          "descarga": false,
+          "sessoes": [
+            {
+              "id": "SA",
+              "nome": "Superior A",
+              "foco": "superior",
+              "tipo_sessao": null,
+              "aquecimento": [
+                {
+                  "ordem": 1,
+                  "id": "ativacao_escapular_elastico",
+                  "nome": "Retração escapular com elástico",
+                  "tipo": "aquecimento",
+                  "padrao_substituido": null,
+                  "formato": "reps",
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "tempo_s": null,
+                  "descanso_s": 30,
+                  "execucao": "Sentado ou em pé, segure o elástico à frente e puxe afastando as escápulas, sem encolher os ombros.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "mobilidade_toracica_rotacao",
+                  "nome": "Rotação torácica",
+                  "tipo": "mobilidade",
+                  "padrao_substituido": null,
+                  "formato": "tempo",
+                  "series": 2,
+                  "reps": null,
+                  "tempo_s": [
+                    30,
+                    45
+                  ],
+                  "descanso_s": 30,
+                  "execucao": "Em quatro apoios ou sentado, gire o tronco abrindo um braço em direção ao teto.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "principal": [
+                {
+                  "ordem": 1,
+                  "id": "supino_maquina",
+                  "nome": "Supino na máquina",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": 42.5,
+                  "orientacao_carga": null,
+                  "execucao": "Costas no encosto. Empurre as alças à frente sem travar os cotovelos e retorne controlando.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "remada_baixa_polia",
+                  "nome": "Remada baixa na polia",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Sentado com o tronco ereto, puxe a barra até o abdômen aproximando as escápulas e retorne.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 3,
+                  "id": "desenvolvimento_maquina_sentado",
+                  "nome": "Desenvolvimento na máquina sentado",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Sentado com encosto firme, empurre as alças acima da cabeça sem travar os cotovelos e retorne.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 4,
+                  "id": "puxada_frente",
+                  "nome": "Puxada na frente",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Sentado, pegada larga. Puxe a barra em direção ao alto do peito e retorne controlando.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "circuito": {
+                "rodadas": 2,
+                "descanso_entre_exercicios_s": 0,
+                "pausa_entre_rodadas_s": [
+                  90,
+                  120
+                ],
+                "exercicios": [
+                  {
+                    "ordem": 1,
+                    "id": "rosca_direta_halteres",
+                    "nome": "Rosca direta com halteres",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé, cotovelos junto ao tronco. Flexione levando o halter ao ombro e desça devagar.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 2,
+                    "id": "triceps_polia",
+                    "nome": "Tríceps na polia",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé diante da polia, cotovelos fixos ao lado do corpo. Estenda os braços e retorne controlando.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 3,
+                    "id": "elevacao_lateral",
+                    "nome": "Elevação lateral",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé, halteres ao lado do corpo. Eleve os braços lateralmente até a altura dos ombros, sem encolher.",
+                    "demo_muscleandstrength": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "IA",
+              "nome": "Inferior A",
+              "foco": "inferior",
+              "tipo_sessao": null,
+              "aquecimento": [
+                {
+                  "ordem": 1,
+                  "id": "ativacao_gluteo_medio_banda",
+                  "nome": "Caminhada lateral com elástico",
+                  "tipo": "aquecimento",
+                  "padrao_substituido": null,
+                  "formato": "reps",
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "tempo_s": null,
+                  "descanso_s": 30,
+                  "execucao": "Elástico acima dos joelhos. Dê passos laterais curtos mantendo o quadril alinhado e os joelhos levemente flexionados.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "mobilidade_tornozelo_parede",
+                  "nome": "Mobilidade de tornozelo na parede",
+                  "tipo": "mobilidade",
+                  "padrao_substituido": null,
+                  "formato": "tempo",
+                  "series": 2,
+                  "reps": null,
+                  "tempo_s": [
+                    30,
+                    45
+                  ],
+                  "descanso_s": 30,
+                  "execucao": "De frente para a parede, leve o joelho à frente sem tirar o calcanhar do chão.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "principal": [
+                {
+                  "ordem": 1,
+                  "id": "agachamento_goblet",
+                  "nome": "Agachamento goblet",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Segure um halter junto ao peito. Desça com o tronco ereto até onde houver controle e suba.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "levantamento_terra_romeno",
+                  "nome": "Levantamento terra romeno",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Joelhos levemente flexionados. Desça a barra rente às pernas, mantendo a coluna neutra, até sentir o alongamento, e suba.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 3,
+                  "id": "agachamento_caixa",
+                  "nome": "Agachamento na caixa",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Sente em uma caixa na altura definida, mantendo o tronco firme. Levante sem balançar.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 4,
+                  "id": "stiff_halteres",
+                  "nome": "Stiff com halteres",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Halteres junto às coxas. Empurre o quadril para trás mantendo a coluna neutra e suba apertando os glúteos.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "circuito": {
+                "rodadas": 2,
+                "descanso_entre_exercicios_s": 0,
+                "pausa_entre_rodadas_s": [
+                  90,
+                  120
+                ],
+                "exercicios": [
+                  {
+                    "ordem": 1,
+                    "id": "mesa_flexora",
+                    "nome": "Mesa flexora",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Deitado de bruços, flexione os joelhos levando o calcanhar em direção ao glúteo. Desça controlando.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 2,
+                    "id": "panturrilha_em_pe",
+                    "nome": "Panturrilha em pé na máquina",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Apoie os ombros na máquina, suba na ponta dos pés e desça alongando a panturrilha.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 3,
+                    "id": "prancha_frontal",
+                    "nome": "Prancha frontal",
+                    "tipo": "core",
+                    "padrao_substituido": null,
+                    "formato": "tempo",
+                    "series": 2,
+                    "tempo_s": [
+                      30,
+                      40
+                    ],
+                    "reps": null,
+                    "orientacao_carga": null,
+                    "execucao": "Apoie antebraços e pontas dos pés. Mantenha o corpo em linha reta contraindo o abdômen.",
+                    "demo_muscleandstrength": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "SB",
+              "nome": "Superior B",
+              "foco": "superior",
+              "tipo_sessao": null,
+              "aquecimento": [
+                {
+                  "ordem": 1,
+                  "id": "ativacao_escapular_elastico",
+                  "nome": "Retração escapular com elástico",
+                  "tipo": "aquecimento",
+                  "padrao_substituido": null,
+                  "formato": "reps",
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "tempo_s": null,
+                  "descanso_s": 30,
+                  "execucao": "Sentado ou em pé, segure o elástico à frente e puxe afastando as escápulas, sem encolher os ombros.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "mobilidade_toracica_rotacao",
+                  "nome": "Rotação torácica",
+                  "tipo": "mobilidade",
+                  "padrao_substituido": null,
+                  "formato": "tempo",
+                  "series": 2,
+                  "reps": null,
+                  "tempo_s": [
+                    30,
+                    45
+                  ],
+                  "descanso_s": 30,
+                  "execucao": "Em quatro apoios ou sentado, gire o tronco abrindo um braço em direção ao teto.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "principal": [
+                {
+                  "ordem": 1,
+                  "id": "desenvolvimento_maquina_sentado",
+                  "nome": "Desenvolvimento na máquina sentado",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Sentado com encosto firme, empurre as alças acima da cabeça sem travar os cotovelos e retorne.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "puxada_frente",
+                  "nome": "Puxada na frente",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Sentado, pegada larga. Puxe a barra em direção ao alto do peito e retorne controlando.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 3,
+                  "id": "supino_maquina",
+                  "nome": "Supino na máquina",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": 42.5,
+                  "orientacao_carga": null,
+                  "execucao": "Costas no encosto. Empurre as alças à frente sem travar os cotovelos e retorne controlando.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 4,
+                  "id": "remada_baixa_polia",
+                  "nome": "Remada baixa na polia",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Sentado com o tronco ereto, puxe a barra até o abdômen aproximando as escápulas e retorne.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "circuito": {
+                "rodadas": 2,
+                "descanso_entre_exercicios_s": 0,
+                "pausa_entre_rodadas_s": [
+                  90,
+                  120
+                ],
+                "exercicios": [
+                  {
+                    "ordem": 1,
+                    "id": "rosca_direta_halteres",
+                    "nome": "Rosca direta com halteres",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé, cotovelos junto ao tronco. Flexione levando o halter ao ombro e desça devagar.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 2,
+                    "id": "triceps_polia",
+                    "nome": "Tríceps na polia",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé diante da polia, cotovelos fixos ao lado do corpo. Estenda os braços e retorne controlando.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 3,
+                    "id": "prancha_frontal",
+                    "nome": "Prancha frontal",
+                    "tipo": "core",
+                    "padrao_substituido": null,
+                    "formato": "tempo",
+                    "series": 2,
+                    "tempo_s": [
+                      30,
+                      40
+                    ],
+                    "reps": null,
+                    "orientacao_carga": null,
+                    "execucao": "Apoie antebraços e pontas dos pés. Mantenha o corpo em linha reta contraindo o abdômen.",
+                    "demo_muscleandstrength": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "IB",
+              "nome": "Inferior B",
+              "foco": "inferior",
+              "tipo_sessao": null,
+              "aquecimento": [
+                {
+                  "ordem": 1,
+                  "id": "ativacao_gluteo_medio_banda",
+                  "nome": "Caminhada lateral com elástico",
+                  "tipo": "aquecimento",
+                  "padrao_substituido": null,
+                  "formato": "reps",
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "tempo_s": null,
+                  "descanso_s": 30,
+                  "execucao": "Elástico acima dos joelhos. Dê passos laterais curtos mantendo o quadril alinhado e os joelhos levemente flexionados.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "mobilidade_tornozelo_parede",
+                  "nome": "Mobilidade de tornozelo na parede",
+                  "tipo": "mobilidade",
+                  "padrao_substituido": null,
+                  "formato": "tempo",
+                  "series": 2,
+                  "reps": null,
+                  "tempo_s": [
+                    30,
+                    45
+                  ],
+                  "descanso_s": 30,
+                  "execucao": "De frente para a parede, leve o joelho à frente sem tirar o calcanhar do chão.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "principal": [
+                {
+                  "ordem": 1,
+                  "id": "levantamento_terra_romeno",
+                  "nome": "Levantamento terra romeno",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Joelhos levemente flexionados. Desça a barra rente às pernas, mantendo a coluna neutra, até sentir o alongamento, e suba.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "agachamento_goblet",
+                  "nome": "Agachamento goblet",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Segure um halter junto ao peito. Desça com o tronco ereto até onde houver controle e suba.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 3,
+                  "id": "stiff_halteres",
+                  "nome": "Stiff com halteres",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Halteres junto às coxas. Empurre o quadril para trás mantendo a coluna neutra e suba apertando os glúteos.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 4,
+                  "id": "agachamento_caixa",
+                  "nome": "Agachamento na caixa",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Sente em uma caixa na altura definida, mantendo o tronco firme. Levante sem balançar.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "circuito": {
+                "rodadas": 2,
+                "descanso_entre_exercicios_s": 0,
+                "pausa_entre_rodadas_s": [
+                  90,
+                  120
+                ],
+                "exercicios": [
+                  {
+                    "ordem": 1,
+                    "id": "step_up_banco",
+                    "nome": "Step-up no banco",
+                    "tipo": "composto",
+                    "padrao_substituido": "isolado_quadriceps",
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Suba no banco com um pé, empurrando pelo calcanhar. Desça de forma controlada.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 2,
+                    "id": "panturrilha_em_pe",
+                    "nome": "Panturrilha em pé na máquina",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Apoie os ombros na máquina, suba na ponta dos pés e desça alongando a panturrilha.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 3,
+                    "id": "prancha_frontal",
+                    "nome": "Prancha frontal",
+                    "tipo": "core",
+                    "padrao_substituido": null,
+                    "formato": "tempo",
+                    "series": 2,
+                    "tempo_s": [
+                      30,
+                      40
+                    ],
+                    "reps": null,
+                    "orientacao_carga": null,
+                    "execucao": "Apoie antebraços e pontas dos pés. Mantenha o corpo em linha reta contraindo o abdômen.",
+                    "demo_muscleandstrength": null
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "semana": 2,
+          "fase": "intensificacao",
+          "descarga": false,
+          "sessoes": [
+            {
+              "id": "SA",
+              "nome": "Superior A",
+              "foco": "superior",
+              "tipo_sessao": null,
+              "aquecimento": [
+                {
+                  "ordem": 1,
+                  "id": "ativacao_escapular_elastico",
+                  "nome": "Retração escapular com elástico",
+                  "tipo": "aquecimento",
+                  "padrao_substituido": null,
+                  "formato": "reps",
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "tempo_s": null,
+                  "descanso_s": 30,
+                  "execucao": "Sentado ou em pé, segure o elástico à frente e puxe afastando as escápulas, sem encolher os ombros.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "mobilidade_toracica_rotacao",
+                  "nome": "Rotação torácica",
+                  "tipo": "mobilidade",
+                  "padrao_substituido": null,
+                  "formato": "tempo",
+                  "series": 2,
+                  "reps": null,
+                  "tempo_s": [
+                    30,
+                    45
+                  ],
+                  "descanso_s": 30,
+                  "execucao": "Em quatro apoios ou sentado, gire o tronco abrindo um braço em direção ao teto.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "principal": [
+                {
+                  "ordem": 1,
+                  "id": "supino_maquina",
+                  "nome": "Supino na máquina",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": 45.5,
+                  "orientacao_carga": null,
+                  "execucao": "Costas no encosto. Empurre as alças à frente sem travar os cotovelos e retorne controlando.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "remada_baixa_polia",
+                  "nome": "Remada baixa na polia",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Sentado com o tronco ereto, puxe a barra até o abdômen aproximando as escápulas e retorne.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 3,
+                  "id": "desenvolvimento_maquina_sentado",
+                  "nome": "Desenvolvimento na máquina sentado",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Sentado com encosto firme, empurre as alças acima da cabeça sem travar os cotovelos e retorne.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 4,
+                  "id": "puxada_frente",
+                  "nome": "Puxada na frente",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Sentado, pegada larga. Puxe a barra em direção ao alto do peito e retorne controlando.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "circuito": {
+                "rodadas": 2,
+                "descanso_entre_exercicios_s": 0,
+                "pausa_entre_rodadas_s": [
+                  90,
+                  120
+                ],
+                "exercicios": [
+                  {
+                    "ordem": 1,
+                    "id": "rosca_direta_halteres",
+                    "nome": "Rosca direta com halteres",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé, cotovelos junto ao tronco. Flexione levando o halter ao ombro e desça devagar.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 2,
+                    "id": "triceps_polia",
+                    "nome": "Tríceps na polia",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé diante da polia, cotovelos fixos ao lado do corpo. Estenda os braços e retorne controlando.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 3,
+                    "id": "elevacao_lateral",
+                    "nome": "Elevação lateral",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé, halteres ao lado do corpo. Eleve os braços lateralmente até a altura dos ombros, sem encolher.",
+                    "demo_muscleandstrength": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "IA",
+              "nome": "Inferior A",
+              "foco": "inferior",
+              "tipo_sessao": null,
+              "aquecimento": [
+                {
+                  "ordem": 1,
+                  "id": "ativacao_gluteo_medio_banda",
+                  "nome": "Caminhada lateral com elástico",
+                  "tipo": "aquecimento",
+                  "padrao_substituido": null,
+                  "formato": "reps",
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "tempo_s": null,
+                  "descanso_s": 30,
+                  "execucao": "Elástico acima dos joelhos. Dê passos laterais curtos mantendo o quadril alinhado e os joelhos levemente flexionados.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "mobilidade_tornozelo_parede",
+                  "nome": "Mobilidade de tornozelo na parede",
+                  "tipo": "mobilidade",
+                  "padrao_substituido": null,
+                  "formato": "tempo",
+                  "series": 2,
+                  "reps": null,
+                  "tempo_s": [
+                    30,
+                    45
+                  ],
+                  "descanso_s": 30,
+                  "execucao": "De frente para a parede, leve o joelho à frente sem tirar o calcanhar do chão.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "principal": [
+                {
+                  "ordem": 1,
+                  "id": "agachamento_goblet",
+                  "nome": "Agachamento goblet",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Segure um halter junto ao peito. Desça com o tronco ereto até onde houver controle e suba.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "levantamento_terra_romeno",
+                  "nome": "Levantamento terra romeno",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Joelhos levemente flexionados. Desça a barra rente às pernas, mantendo a coluna neutra, até sentir o alongamento, e suba.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 3,
+                  "id": "agachamento_caixa",
+                  "nome": "Agachamento na caixa",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Sente em uma caixa na altura definida, mantendo o tronco firme. Levante sem balançar.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 4,
+                  "id": "stiff_halteres",
+                  "nome": "Stiff com halteres",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Halteres junto às coxas. Empurre o quadril para trás mantendo a coluna neutra e suba apertando os glúteos.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "circuito": {
+                "rodadas": 2,
+                "descanso_entre_exercicios_s": 0,
+                "pausa_entre_rodadas_s": [
+                  90,
+                  120
+                ],
+                "exercicios": [
+                  {
+                    "ordem": 1,
+                    "id": "mesa_flexora",
+                    "nome": "Mesa flexora",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Deitado de bruços, flexione os joelhos levando o calcanhar em direção ao glúteo. Desça controlando.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 2,
+                    "id": "panturrilha_em_pe",
+                    "nome": "Panturrilha em pé na máquina",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Apoie os ombros na máquina, suba na ponta dos pés e desça alongando a panturrilha.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 3,
+                    "id": "prancha_frontal",
+                    "nome": "Prancha frontal",
+                    "tipo": "core",
+                    "padrao_substituido": null,
+                    "formato": "tempo",
+                    "series": 2,
+                    "tempo_s": [
+                      30,
+                      40
+                    ],
+                    "reps": null,
+                    "orientacao_carga": null,
+                    "execucao": "Apoie antebraços e pontas dos pés. Mantenha o corpo em linha reta contraindo o abdômen.",
+                    "demo_muscleandstrength": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "SB",
+              "nome": "Superior B",
+              "foco": "superior",
+              "tipo_sessao": null,
+              "aquecimento": [
+                {
+                  "ordem": 1,
+                  "id": "ativacao_escapular_elastico",
+                  "nome": "Retração escapular com elástico",
+                  "tipo": "aquecimento",
+                  "padrao_substituido": null,
+                  "formato": "reps",
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "tempo_s": null,
+                  "descanso_s": 30,
+                  "execucao": "Sentado ou em pé, segure o elástico à frente e puxe afastando as escápulas, sem encolher os ombros.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "mobilidade_toracica_rotacao",
+                  "nome": "Rotação torácica",
+                  "tipo": "mobilidade",
+                  "padrao_substituido": null,
+                  "formato": "tempo",
+                  "series": 2,
+                  "reps": null,
+                  "tempo_s": [
+                    30,
+                    45
+                  ],
+                  "descanso_s": 30,
+                  "execucao": "Em quatro apoios ou sentado, gire o tronco abrindo um braço em direção ao teto.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "principal": [
+                {
+                  "ordem": 1,
+                  "id": "desenvolvimento_maquina_sentado",
+                  "nome": "Desenvolvimento na máquina sentado",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Sentado com encosto firme, empurre as alças acima da cabeça sem travar os cotovelos e retorne.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "puxada_frente",
+                  "nome": "Puxada na frente",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Sentado, pegada larga. Puxe a barra em direção ao alto do peito e retorne controlando.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 3,
+                  "id": "supino_maquina",
+                  "nome": "Supino na máquina",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": 45.5,
+                  "orientacao_carga": null,
+                  "execucao": "Costas no encosto. Empurre as alças à frente sem travar os cotovelos e retorne controlando.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 4,
+                  "id": "remada_baixa_polia",
+                  "nome": "Remada baixa na polia",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Sentado com o tronco ereto, puxe a barra até o abdômen aproximando as escápulas e retorne.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "circuito": {
+                "rodadas": 2,
+                "descanso_entre_exercicios_s": 0,
+                "pausa_entre_rodadas_s": [
+                  90,
+                  120
+                ],
+                "exercicios": [
+                  {
+                    "ordem": 1,
+                    "id": "rosca_direta_halteres",
+                    "nome": "Rosca direta com halteres",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé, cotovelos junto ao tronco. Flexione levando o halter ao ombro e desça devagar.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 2,
+                    "id": "triceps_polia",
+                    "nome": "Tríceps na polia",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé diante da polia, cotovelos fixos ao lado do corpo. Estenda os braços e retorne controlando.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 3,
+                    "id": "prancha_frontal",
+                    "nome": "Prancha frontal",
+                    "tipo": "core",
+                    "padrao_substituido": null,
+                    "formato": "tempo",
+                    "series": 2,
+                    "tempo_s": [
+                      30,
+                      40
+                    ],
+                    "reps": null,
+                    "orientacao_carga": null,
+                    "execucao": "Apoie antebraços e pontas dos pés. Mantenha o corpo em linha reta contraindo o abdômen.",
+                    "demo_muscleandstrength": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "IB",
+              "nome": "Inferior B",
+              "foco": "inferior",
+              "tipo_sessao": null,
+              "aquecimento": [
+                {
+                  "ordem": 1,
+                  "id": "ativacao_gluteo_medio_banda",
+                  "nome": "Caminhada lateral com elástico",
+                  "tipo": "aquecimento",
+                  "padrao_substituido": null,
+                  "formato": "reps",
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "tempo_s": null,
+                  "descanso_s": 30,
+                  "execucao": "Elástico acima dos joelhos. Dê passos laterais curtos mantendo o quadril alinhado e os joelhos levemente flexionados.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "mobilidade_tornozelo_parede",
+                  "nome": "Mobilidade de tornozelo na parede",
+                  "tipo": "mobilidade",
+                  "padrao_substituido": null,
+                  "formato": "tempo",
+                  "series": 2,
+                  "reps": null,
+                  "tempo_s": [
+                    30,
+                    45
+                  ],
+                  "descanso_s": 30,
+                  "execucao": "De frente para a parede, leve o joelho à frente sem tirar o calcanhar do chão.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "principal": [
+                {
+                  "ordem": 1,
+                  "id": "levantamento_terra_romeno",
+                  "nome": "Levantamento terra romeno",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Joelhos levemente flexionados. Desça a barra rente às pernas, mantendo a coluna neutra, até sentir o alongamento, e suba.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "agachamento_goblet",
+                  "nome": "Agachamento goblet",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Segure um halter junto ao peito. Desça com o tronco ereto até onde houver controle e suba.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 3,
+                  "id": "stiff_halteres",
+                  "nome": "Stiff com halteres",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Halteres junto às coxas. Empurre o quadril para trás mantendo a coluna neutra e suba apertando os glúteos.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 4,
+                  "id": "agachamento_caixa",
+                  "nome": "Agachamento na caixa",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 3,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 3 repetições de reserva",
+                  "execucao": "Sente em uma caixa na altura definida, mantendo o tronco firme. Levante sem balançar.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "circuito": {
+                "rodadas": 2,
+                "descanso_entre_exercicios_s": 0,
+                "pausa_entre_rodadas_s": [
+                  90,
+                  120
+                ],
+                "exercicios": [
+                  {
+                    "ordem": 1,
+                    "id": "step_up_banco",
+                    "nome": "Step-up no banco",
+                    "tipo": "composto",
+                    "padrao_substituido": "isolado_quadriceps",
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Suba no banco com um pé, empurrando pelo calcanhar. Desça de forma controlada.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 2,
+                    "id": "panturrilha_em_pe",
+                    "nome": "Panturrilha em pé na máquina",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Apoie os ombros na máquina, suba na ponta dos pés e desça alongando a panturrilha.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 3,
+                    "id": "prancha_frontal",
+                    "nome": "Prancha frontal",
+                    "tipo": "core",
+                    "padrao_substituido": null,
+                    "formato": "tempo",
+                    "series": 2,
+                    "tempo_s": [
+                      30,
+                      40
+                    ],
+                    "reps": null,
+                    "orientacao_carga": null,
+                    "execucao": "Apoie antebraços e pontas dos pés. Mantenha o corpo em linha reta contraindo o abdômen.",
+                    "demo_muscleandstrength": null
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "semana": 3,
+          "fase": "intensificacao",
+          "descarga": false,
+          "sessoes": [
+            {
+              "id": "SA",
+              "nome": "Superior A",
+              "foco": "superior",
+              "tipo_sessao": null,
+              "aquecimento": [
+                {
+                  "ordem": 1,
+                  "id": "ativacao_escapular_elastico",
+                  "nome": "Retração escapular com elástico",
+                  "tipo": "aquecimento",
+                  "padrao_substituido": null,
+                  "formato": "reps",
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "tempo_s": null,
+                  "descanso_s": 30,
+                  "execucao": "Sentado ou em pé, segure o elástico à frente e puxe afastando as escápulas, sem encolher os ombros.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "mobilidade_toracica_rotacao",
+                  "nome": "Rotação torácica",
+                  "tipo": "mobilidade",
+                  "padrao_substituido": null,
+                  "formato": "tempo",
+                  "series": 2,
+                  "reps": null,
+                  "tempo_s": [
+                    30,
+                    45
+                  ],
+                  "descanso_s": 30,
+                  "execucao": "Em quatro apoios ou sentado, gire o tronco abrindo um braço em direção ao teto.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "principal": [
+                {
+                  "ordem": 1,
+                  "id": "supino_maquina",
+                  "nome": "Supino na máquina",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 2,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": 49,
+                  "orientacao_carga": null,
+                  "execucao": "Costas no encosto. Empurre as alças à frente sem travar os cotovelos e retorne controlando.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "remada_baixa_polia",
+                  "nome": "Remada baixa na polia",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 2,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 2 repetições de reserva",
+                  "execucao": "Sentado com o tronco ereto, puxe a barra até o abdômen aproximando as escápulas e retorne.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 3,
+                  "id": "desenvolvimento_maquina_sentado",
+                  "nome": "Desenvolvimento na máquina sentado",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 2,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 2 repetições de reserva",
+                  "execucao": "Sentado com encosto firme, empurre as alças acima da cabeça sem travar os cotovelos e retorne.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 4,
+                  "id": "puxada_frente",
+                  "nome": "Puxada na frente",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 2,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 2 repetições de reserva",
+                  "execucao": "Sentado, pegada larga. Puxe a barra em direção ao alto do peito e retorne controlando.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "circuito": {
+                "rodadas": 2,
+                "descanso_entre_exercicios_s": 0,
+                "pausa_entre_rodadas_s": [
+                  90,
+                  120
+                ],
+                "exercicios": [
+                  {
+                    "ordem": 1,
+                    "id": "rosca_direta_halteres",
+                    "nome": "Rosca direta com halteres",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé, cotovelos junto ao tronco. Flexione levando o halter ao ombro e desça devagar.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 2,
+                    "id": "triceps_polia",
+                    "nome": "Tríceps na polia",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé diante da polia, cotovelos fixos ao lado do corpo. Estenda os braços e retorne controlando.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 3,
+                    "id": "elevacao_lateral",
+                    "nome": "Elevação lateral",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé, halteres ao lado do corpo. Eleve os braços lateralmente até a altura dos ombros, sem encolher.",
+                    "demo_muscleandstrength": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "IA",
+              "nome": "Inferior A",
+              "foco": "inferior",
+              "tipo_sessao": null,
+              "aquecimento": [
+                {
+                  "ordem": 1,
+                  "id": "ativacao_gluteo_medio_banda",
+                  "nome": "Caminhada lateral com elástico",
+                  "tipo": "aquecimento",
+                  "padrao_substituido": null,
+                  "formato": "reps",
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "tempo_s": null,
+                  "descanso_s": 30,
+                  "execucao": "Elástico acima dos joelhos. Dê passos laterais curtos mantendo o quadril alinhado e os joelhos levemente flexionados.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "mobilidade_tornozelo_parede",
+                  "nome": "Mobilidade de tornozelo na parede",
+                  "tipo": "mobilidade",
+                  "padrao_substituido": null,
+                  "formato": "tempo",
+                  "series": 2,
+                  "reps": null,
+                  "tempo_s": [
+                    30,
+                    45
+                  ],
+                  "descanso_s": 30,
+                  "execucao": "De frente para a parede, leve o joelho à frente sem tirar o calcanhar do chão.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "principal": [
+                {
+                  "ordem": 1,
+                  "id": "agachamento_goblet",
+                  "nome": "Agachamento goblet",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 2,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 2 repetições de reserva",
+                  "execucao": "Segure um halter junto ao peito. Desça com o tronco ereto até onde houver controle e suba.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "levantamento_terra_romeno",
+                  "nome": "Levantamento terra romeno",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 2,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 2 repetições de reserva",
+                  "execucao": "Joelhos levemente flexionados. Desça a barra rente às pernas, mantendo a coluna neutra, até sentir o alongamento, e suba.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 3,
+                  "id": "agachamento_caixa",
+                  "nome": "Agachamento na caixa",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 2,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 2 repetições de reserva",
+                  "execucao": "Sente em uma caixa na altura definida, mantendo o tronco firme. Levante sem balançar.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 4,
+                  "id": "stiff_halteres",
+                  "nome": "Stiff com halteres",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 2,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 2 repetições de reserva",
+                  "execucao": "Halteres junto às coxas. Empurre o quadril para trás mantendo a coluna neutra e suba apertando os glúteos.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "circuito": {
+                "rodadas": 2,
+                "descanso_entre_exercicios_s": 0,
+                "pausa_entre_rodadas_s": [
+                  90,
+                  120
+                ],
+                "exercicios": [
+                  {
+                    "ordem": 1,
+                    "id": "mesa_flexora",
+                    "nome": "Mesa flexora",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Deitado de bruços, flexione os joelhos levando o calcanhar em direção ao glúteo. Desça controlando.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 2,
+                    "id": "panturrilha_em_pe",
+                    "nome": "Panturrilha em pé na máquina",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Apoie os ombros na máquina, suba na ponta dos pés e desça alongando a panturrilha.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 3,
+                    "id": "prancha_frontal",
+                    "nome": "Prancha frontal",
+                    "tipo": "core",
+                    "padrao_substituido": null,
+                    "formato": "tempo",
+                    "series": 2,
+                    "tempo_s": [
+                      30,
+                      40
+                    ],
+                    "reps": null,
+                    "orientacao_carga": null,
+                    "execucao": "Apoie antebraços e pontas dos pés. Mantenha o corpo em linha reta contraindo o abdômen.",
+                    "demo_muscleandstrength": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "SB",
+              "nome": "Superior B",
+              "foco": "superior",
+              "tipo_sessao": null,
+              "aquecimento": [
+                {
+                  "ordem": 1,
+                  "id": "ativacao_escapular_elastico",
+                  "nome": "Retração escapular com elástico",
+                  "tipo": "aquecimento",
+                  "padrao_substituido": null,
+                  "formato": "reps",
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "tempo_s": null,
+                  "descanso_s": 30,
+                  "execucao": "Sentado ou em pé, segure o elástico à frente e puxe afastando as escápulas, sem encolher os ombros.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "mobilidade_toracica_rotacao",
+                  "nome": "Rotação torácica",
+                  "tipo": "mobilidade",
+                  "padrao_substituido": null,
+                  "formato": "tempo",
+                  "series": 2,
+                  "reps": null,
+                  "tempo_s": [
+                    30,
+                    45
+                  ],
+                  "descanso_s": 30,
+                  "execucao": "Em quatro apoios ou sentado, gire o tronco abrindo um braço em direção ao teto.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "principal": [
+                {
+                  "ordem": 1,
+                  "id": "desenvolvimento_maquina_sentado",
+                  "nome": "Desenvolvimento na máquina sentado",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 2,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 2 repetições de reserva",
+                  "execucao": "Sentado com encosto firme, empurre as alças acima da cabeça sem travar os cotovelos e retorne.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "puxada_frente",
+                  "nome": "Puxada na frente",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 2,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 2 repetições de reserva",
+                  "execucao": "Sentado, pegada larga. Puxe a barra em direção ao alto do peito e retorne controlando.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 3,
+                  "id": "supino_maquina",
+                  "nome": "Supino na máquina",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 2,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": 49,
+                  "orientacao_carga": null,
+                  "execucao": "Costas no encosto. Empurre as alças à frente sem travar os cotovelos e retorne controlando.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 4,
+                  "id": "remada_baixa_polia",
+                  "nome": "Remada baixa na polia",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 2,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 2 repetições de reserva",
+                  "execucao": "Sentado com o tronco ereto, puxe a barra até o abdômen aproximando as escápulas e retorne.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "circuito": {
+                "rodadas": 2,
+                "descanso_entre_exercicios_s": 0,
+                "pausa_entre_rodadas_s": [
+                  90,
+                  120
+                ],
+                "exercicios": [
+                  {
+                    "ordem": 1,
+                    "id": "rosca_direta_halteres",
+                    "nome": "Rosca direta com halteres",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé, cotovelos junto ao tronco. Flexione levando o halter ao ombro e desça devagar.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 2,
+                    "id": "triceps_polia",
+                    "nome": "Tríceps na polia",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé diante da polia, cotovelos fixos ao lado do corpo. Estenda os braços e retorne controlando.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 3,
+                    "id": "prancha_frontal",
+                    "nome": "Prancha frontal",
+                    "tipo": "core",
+                    "padrao_substituido": null,
+                    "formato": "tempo",
+                    "series": 2,
+                    "tempo_s": [
+                      30,
+                      40
+                    ],
+                    "reps": null,
+                    "orientacao_carga": null,
+                    "execucao": "Apoie antebraços e pontas dos pés. Mantenha o corpo em linha reta contraindo o abdômen.",
+                    "demo_muscleandstrength": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "IB",
+              "nome": "Inferior B",
+              "foco": "inferior",
+              "tipo_sessao": null,
+              "aquecimento": [
+                {
+                  "ordem": 1,
+                  "id": "ativacao_gluteo_medio_banda",
+                  "nome": "Caminhada lateral com elástico",
+                  "tipo": "aquecimento",
+                  "padrao_substituido": null,
+                  "formato": "reps",
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "tempo_s": null,
+                  "descanso_s": 30,
+                  "execucao": "Elástico acima dos joelhos. Dê passos laterais curtos mantendo o quadril alinhado e os joelhos levemente flexionados.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "mobilidade_tornozelo_parede",
+                  "nome": "Mobilidade de tornozelo na parede",
+                  "tipo": "mobilidade",
+                  "padrao_substituido": null,
+                  "formato": "tempo",
+                  "series": 2,
+                  "reps": null,
+                  "tempo_s": [
+                    30,
+                    45
+                  ],
+                  "descanso_s": 30,
+                  "execucao": "De frente para a parede, leve o joelho à frente sem tirar o calcanhar do chão.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "principal": [
+                {
+                  "ordem": 1,
+                  "id": "levantamento_terra_romeno",
+                  "nome": "Levantamento terra romeno",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 2,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 2 repetições de reserva",
+                  "execucao": "Joelhos levemente flexionados. Desça a barra rente às pernas, mantendo a coluna neutra, até sentir o alongamento, e suba.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "agachamento_goblet",
+                  "nome": "Agachamento goblet",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 2,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 2 repetições de reserva",
+                  "execucao": "Segure um halter junto ao peito. Desça com o tronco ereto até onde houver controle e suba.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 3,
+                  "id": "stiff_halteres",
+                  "nome": "Stiff com halteres",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 2,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 2 repetições de reserva",
+                  "execucao": "Halteres junto às coxas. Empurre o quadril para trás mantendo a coluna neutra e suba apertando os glúteos.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 4,
+                  "id": "agachamento_caixa",
+                  "nome": "Agachamento na caixa",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 3,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 2,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 2 repetições de reserva",
+                  "execucao": "Sente em uma caixa na altura definida, mantendo o tronco firme. Levante sem balançar.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "circuito": {
+                "rodadas": 2,
+                "descanso_entre_exercicios_s": 0,
+                "pausa_entre_rodadas_s": [
+                  90,
+                  120
+                ],
+                "exercicios": [
+                  {
+                    "ordem": 1,
+                    "id": "step_up_banco",
+                    "nome": "Step-up no banco",
+                    "tipo": "composto",
+                    "padrao_substituido": "isolado_quadriceps",
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Suba no banco com um pé, empurrando pelo calcanhar. Desça de forma controlada.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 2,
+                    "id": "panturrilha_em_pe",
+                    "nome": "Panturrilha em pé na máquina",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Apoie os ombros na máquina, suba na ponta dos pés e desça alongando a panturrilha.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 3,
+                    "id": "prancha_frontal",
+                    "nome": "Prancha frontal",
+                    "tipo": "core",
+                    "padrao_substituido": null,
+                    "formato": "tempo",
+                    "series": 2,
+                    "tempo_s": [
+                      30,
+                      40
+                    ],
+                    "reps": null,
+                    "orientacao_carga": null,
+                    "execucao": "Apoie antebraços e pontas dos pés. Mantenha o corpo em linha reta contraindo o abdômen.",
+                    "demo_muscleandstrength": null
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "semana": 4,
+          "fase": "descarga",
+          "descarga": true,
+          "sessoes": [
+            {
+              "id": "SA",
+              "nome": "Superior A",
+              "foco": "superior",
+              "tipo_sessao": null,
+              "aquecimento": [
+                {
+                  "ordem": 1,
+                  "id": "ativacao_escapular_elastico",
+                  "nome": "Retração escapular com elástico",
+                  "tipo": "aquecimento",
+                  "padrao_substituido": null,
+                  "formato": "reps",
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "tempo_s": null,
+                  "descanso_s": 30,
+                  "execucao": "Sentado ou em pé, segure o elástico à frente e puxe afastando as escápulas, sem encolher os ombros.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "mobilidade_toracica_rotacao",
+                  "nome": "Rotação torácica",
+                  "tipo": "mobilidade",
+                  "padrao_substituido": null,
+                  "formato": "tempo",
+                  "series": 2,
+                  "reps": null,
+                  "tempo_s": [
+                    30,
+                    45
+                  ],
+                  "descanso_s": 30,
+                  "execucao": "Em quatro apoios ou sentado, gire o tronco abrindo um braço em direção ao teto.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "principal": [
+                {
+                  "ordem": 1,
+                  "id": "supino_maquina",
+                  "nome": "Supino na máquina",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 4,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": 39.5,
+                  "orientacao_carga": null,
+                  "execucao": "Costas no encosto. Empurre as alças à frente sem travar os cotovelos e retorne controlando.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "remada_baixa_polia",
+                  "nome": "Remada baixa na polia",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 4,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 4 repetições de reserva",
+                  "execucao": "Sentado com o tronco ereto, puxe a barra até o abdômen aproximando as escápulas e retorne.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 3,
+                  "id": "desenvolvimento_maquina_sentado",
+                  "nome": "Desenvolvimento na máquina sentado",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 4,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 4 repetições de reserva",
+                  "execucao": "Sentado com encosto firme, empurre as alças acima da cabeça sem travar os cotovelos e retorne.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 4,
+                  "id": "puxada_frente",
+                  "nome": "Puxada na frente",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 4,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 4 repetições de reserva",
+                  "execucao": "Sentado, pegada larga. Puxe a barra em direção ao alto do peito e retorne controlando.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "circuito": {
+                "rodadas": 2,
+                "descanso_entre_exercicios_s": 0,
+                "pausa_entre_rodadas_s": [
+                  90,
+                  120
+                ],
+                "exercicios": [
+                  {
+                    "ordem": 1,
+                    "id": "rosca_direta_halteres",
+                    "nome": "Rosca direta com halteres",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé, cotovelos junto ao tronco. Flexione levando o halter ao ombro e desça devagar.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 2,
+                    "id": "triceps_polia",
+                    "nome": "Tríceps na polia",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé diante da polia, cotovelos fixos ao lado do corpo. Estenda os braços e retorne controlando.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 3,
+                    "id": "elevacao_lateral",
+                    "nome": "Elevação lateral",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé, halteres ao lado do corpo. Eleve os braços lateralmente até a altura dos ombros, sem encolher.",
+                    "demo_muscleandstrength": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "IA",
+              "nome": "Inferior A",
+              "foco": "inferior",
+              "tipo_sessao": null,
+              "aquecimento": [
+                {
+                  "ordem": 1,
+                  "id": "ativacao_gluteo_medio_banda",
+                  "nome": "Caminhada lateral com elástico",
+                  "tipo": "aquecimento",
+                  "padrao_substituido": null,
+                  "formato": "reps",
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "tempo_s": null,
+                  "descanso_s": 30,
+                  "execucao": "Elástico acima dos joelhos. Dê passos laterais curtos mantendo o quadril alinhado e os joelhos levemente flexionados.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "mobilidade_tornozelo_parede",
+                  "nome": "Mobilidade de tornozelo na parede",
+                  "tipo": "mobilidade",
+                  "padrao_substituido": null,
+                  "formato": "tempo",
+                  "series": 2,
+                  "reps": null,
+                  "tempo_s": [
+                    30,
+                    45
+                  ],
+                  "descanso_s": 30,
+                  "execucao": "De frente para a parede, leve o joelho à frente sem tirar o calcanhar do chão.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "principal": [
+                {
+                  "ordem": 1,
+                  "id": "agachamento_goblet",
+                  "nome": "Agachamento goblet",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 2,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 4,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 4 repetições de reserva",
+                  "execucao": "Segure um halter junto ao peito. Desça com o tronco ereto até onde houver controle e suba.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "levantamento_terra_romeno",
+                  "nome": "Levantamento terra romeno",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 2,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 4,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 4 repetições de reserva",
+                  "execucao": "Joelhos levemente flexionados. Desça a barra rente às pernas, mantendo a coluna neutra, até sentir o alongamento, e suba.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 3,
+                  "id": "agachamento_caixa",
+                  "nome": "Agachamento na caixa",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 2,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 4,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 4 repetições de reserva",
+                  "execucao": "Sente em uma caixa na altura definida, mantendo o tronco firme. Levante sem balançar.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 4,
+                  "id": "stiff_halteres",
+                  "nome": "Stiff com halteres",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 2,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 4,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 4 repetições de reserva",
+                  "execucao": "Halteres junto às coxas. Empurre o quadril para trás mantendo a coluna neutra e suba apertando os glúteos.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "circuito": {
+                "rodadas": 2,
+                "descanso_entre_exercicios_s": 0,
+                "pausa_entre_rodadas_s": [
+                  90,
+                  120
+                ],
+                "exercicios": [
+                  {
+                    "ordem": 1,
+                    "id": "mesa_flexora",
+                    "nome": "Mesa flexora",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Deitado de bruços, flexione os joelhos levando o calcanhar em direção ao glúteo. Desça controlando.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 2,
+                    "id": "panturrilha_em_pe",
+                    "nome": "Panturrilha em pé na máquina",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Apoie os ombros na máquina, suba na ponta dos pés e desça alongando a panturrilha.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 3,
+                    "id": "prancha_frontal",
+                    "nome": "Prancha frontal",
+                    "tipo": "core",
+                    "padrao_substituido": null,
+                    "formato": "tempo",
+                    "series": 2,
+                    "tempo_s": [
+                      30,
+                      40
+                    ],
+                    "reps": null,
+                    "orientacao_carga": null,
+                    "execucao": "Apoie antebraços e pontas dos pés. Mantenha o corpo em linha reta contraindo o abdômen.",
+                    "demo_muscleandstrength": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "SB",
+              "nome": "Superior B",
+              "foco": "superior",
+              "tipo_sessao": null,
+              "aquecimento": [
+                {
+                  "ordem": 1,
+                  "id": "ativacao_escapular_elastico",
+                  "nome": "Retração escapular com elástico",
+                  "tipo": "aquecimento",
+                  "padrao_substituido": null,
+                  "formato": "reps",
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "tempo_s": null,
+                  "descanso_s": 30,
+                  "execucao": "Sentado ou em pé, segure o elástico à frente e puxe afastando as escápulas, sem encolher os ombros.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "mobilidade_toracica_rotacao",
+                  "nome": "Rotação torácica",
+                  "tipo": "mobilidade",
+                  "padrao_substituido": null,
+                  "formato": "tempo",
+                  "series": 2,
+                  "reps": null,
+                  "tempo_s": [
+                    30,
+                    45
+                  ],
+                  "descanso_s": 30,
+                  "execucao": "Em quatro apoios ou sentado, gire o tronco abrindo um braço em direção ao teto.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "principal": [
+                {
+                  "ordem": 1,
+                  "id": "desenvolvimento_maquina_sentado",
+                  "nome": "Desenvolvimento na máquina sentado",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 4,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 4 repetições de reserva",
+                  "execucao": "Sentado com encosto firme, empurre as alças acima da cabeça sem travar os cotovelos e retorne.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "puxada_frente",
+                  "nome": "Puxada na frente",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 4,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 4 repetições de reserva",
+                  "execucao": "Sentado, pegada larga. Puxe a barra em direção ao alto do peito e retorne controlando.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 3,
+                  "id": "supino_maquina",
+                  "nome": "Supino na máquina",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 4,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": 39.5,
+                  "orientacao_carga": null,
+                  "execucao": "Costas no encosto. Empurre as alças à frente sem travar os cotovelos e retorne controlando.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 4,
+                  "id": "remada_baixa_polia",
+                  "nome": "Remada baixa na polia",
+                  "tipo": "composto",
+                  "regiao": "superior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "rir": 4,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 4 repetições de reserva",
+                  "execucao": "Sentado com o tronco ereto, puxe a barra até o abdômen aproximando as escápulas e retorne.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "circuito": {
+                "rodadas": 2,
+                "descanso_entre_exercicios_s": 0,
+                "pausa_entre_rodadas_s": [
+                  90,
+                  120
+                ],
+                "exercicios": [
+                  {
+                    "ordem": 1,
+                    "id": "rosca_direta_halteres",
+                    "nome": "Rosca direta com halteres",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé, cotovelos junto ao tronco. Flexione levando o halter ao ombro e desça devagar.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 2,
+                    "id": "triceps_polia",
+                    "nome": "Tríceps na polia",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Em pé diante da polia, cotovelos fixos ao lado do corpo. Estenda os braços e retorne controlando.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 3,
+                    "id": "prancha_frontal",
+                    "nome": "Prancha frontal",
+                    "tipo": "core",
+                    "padrao_substituido": null,
+                    "formato": "tempo",
+                    "series": 2,
+                    "tempo_s": [
+                      30,
+                      40
+                    ],
+                    "reps": null,
+                    "orientacao_carga": null,
+                    "execucao": "Apoie antebraços e pontas dos pés. Mantenha o corpo em linha reta contraindo o abdômen.",
+                    "demo_muscleandstrength": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "IB",
+              "nome": "Inferior B",
+              "foco": "inferior",
+              "tipo_sessao": null,
+              "aquecimento": [
+                {
+                  "ordem": 1,
+                  "id": "ativacao_gluteo_medio_banda",
+                  "nome": "Caminhada lateral com elástico",
+                  "tipo": "aquecimento",
+                  "padrao_substituido": null,
+                  "formato": "reps",
+                  "series": 2,
+                  "reps": [
+                    10,
+                    12
+                  ],
+                  "tempo_s": null,
+                  "descanso_s": 30,
+                  "execucao": "Elástico acima dos joelhos. Dê passos laterais curtos mantendo o quadril alinhado e os joelhos levemente flexionados.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "mobilidade_tornozelo_parede",
+                  "nome": "Mobilidade de tornozelo na parede",
+                  "tipo": "mobilidade",
+                  "padrao_substituido": null,
+                  "formato": "tempo",
+                  "series": 2,
+                  "reps": null,
+                  "tempo_s": [
+                    30,
+                    45
+                  ],
+                  "descanso_s": 30,
+                  "execucao": "De frente para a parede, leve o joelho à frente sem tirar o calcanhar do chão.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "principal": [
+                {
+                  "ordem": 1,
+                  "id": "levantamento_terra_romeno",
+                  "nome": "Levantamento terra romeno",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 2,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 4,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 4 repetições de reserva",
+                  "execucao": "Joelhos levemente flexionados. Desça a barra rente às pernas, mantendo a coluna neutra, até sentir o alongamento, e suba.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 2,
+                  "id": "agachamento_goblet",
+                  "nome": "Agachamento goblet",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 2,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 4,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 4 repetições de reserva",
+                  "execucao": "Segure um halter junto ao peito. Desça com o tronco ereto até onde houver controle e suba.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 3,
+                  "id": "stiff_halteres",
+                  "nome": "Stiff com halteres",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 2,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 4,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 4 repetições de reserva",
+                  "execucao": "Halteres junto às coxas. Empurre o quadril para trás mantendo a coluna neutra e suba apertando os glúteos.",
+                  "demo_muscleandstrength": null
+                },
+                {
+                  "ordem": 4,
+                  "id": "agachamento_caixa",
+                  "nome": "Agachamento na caixa",
+                  "tipo": "composto",
+                  "regiao": "inferior",
+                  "padrao_substituido": null,
+                  "ajuste_do_coach": false,
+                  "series": 2,
+                  "reps": [
+                    8,
+                    10
+                  ],
+                  "rir": 4,
+                  "descanso_s": 180,
+                  "cadencia": "excêntrica controlada de 2 a 3 s",
+                  "carga_kg": null,
+                  "orientacao_carga": "na 1ª série, escolha uma carga em que se chegue a 4 repetições de reserva",
+                  "execucao": "Sente em uma caixa na altura definida, mantendo o tronco firme. Levante sem balançar.",
+                  "demo_muscleandstrength": null
+                }
+              ],
+              "circuito": {
+                "rodadas": 2,
+                "descanso_entre_exercicios_s": 0,
+                "pausa_entre_rodadas_s": [
+                  90,
+                  120
+                ],
+                "exercicios": [
+                  {
+                    "ordem": 1,
+                    "id": "step_up_banco",
+                    "nome": "Step-up no banco",
+                    "tipo": "composto",
+                    "padrao_substituido": "isolado_quadriceps",
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Suba no banco com um pé, empurrando pelo calcanhar. Desça de forma controlada.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 2,
+                    "id": "panturrilha_em_pe",
+                    "nome": "Panturrilha em pé na máquina",
+                    "tipo": "isolado",
+                    "padrao_substituido": null,
+                    "formato": "reps",
+                    "series": 2,
+                    "tempo_s": null,
+                    "reps": [
+                      12,
+                      15
+                    ],
+                    "orientacao_carga": "carga que permita completar o circuito com boa técnica (sem progressão automática)",
+                    "execucao": "Apoie os ombros na máquina, suba na ponta dos pés e desça alongando a panturrilha.",
+                    "demo_muscleandstrength": null
+                  },
+                  {
+                    "ordem": 3,
+                    "id": "prancha_frontal",
+                    "nome": "Prancha frontal",
+                    "tipo": "core",
+                    "padrao_substituido": null,
+                    "formato": "tempo",
+                    "series": 2,
+                    "tempo_s": [
+                      30,
+                      40
+                    ],
+                    "reps": null,
+                    "orientacao_carga": null,
+                    "execucao": "Apoie antebraços e pontas dos pés. Mantenha o corpo em linha reta contraindo o abdômen.",
+                    "demo_muscleandstrength": null
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "aprovado_em": "2026-12-01T10:00:00Z"
+  }
+]
