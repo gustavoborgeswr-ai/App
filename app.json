@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "mobile",
-    "slug": "mobile",
+    "name": "Borges Movement Club",
+    "slug": "borges-movement",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -11,7 +11,7 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#B2C244",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -19,7 +19,26 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/favicon.png",
+      "output": "static",
+      "name": "Borges Movement Club",
+      "shortName": "Borges",
+      "description": "Seus treinos aprovados pelo coach, em um só lugar.",
+      "lang": "pt-BR",
+      "display": "standalone",
+      "orientation": "portrait",
+      "startUrl": "/",
+      "backgroundColor": "#F5F5F5",
+      "themeColor": "#000000"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "root": "src/app"
+        }
+      ]
+    ],
+    "scheme": "borges"
   }
 }
